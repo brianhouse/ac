@@ -1,0 +1,15 @@
+#N canvas 827 239 734 565 12;
+#X obj 299 82 ac/mic~;
+#X obj 299 224 ac/hush~ 0.05 300;
+#X obj 299 457 ac/spkr~;
+#X obj 105 224 ac/follower~ 20;
+#X obj 105 270 ac/unsig~;
+#X floatatom 105 310 8 0 0 0 - - - 12;
+#X text 684 520 BH for AC ARHA/MUSI 274;
+#X text 499 148 Noise gate. Passes audio only while its level is above the threshold \, and stays open for the hold time after the level drops. Two arguments: threshold (default 0.05) and hold in ms (default 300).;
+#X connect 0 0 1 0;
+#X connect 0 0 3 0;
+#X connect 1 0 2 0;
+#X connect 1 0 2 1;
+#X connect 3 0 4 0;
+#X connect 4 0 5 0;
